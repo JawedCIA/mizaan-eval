@@ -7,7 +7,7 @@ Frozen eval model for the main result: **gpt-4o-mini** +
 `text-embedding-3-small` (1536-dim). Robustness passes: **gpt-4.1** and
 **claude-sonnet-4-6** (phases A–C only).
 
-> Every number in the paper's Section 6 traces to a JSON file under `results/`.
+> Every number in the paper's Section 6 (camera-ready: Section 5) traces to a JSON file under `results/`.
 > Those files contain only item ids, scores, and telemetry — no raw item text —
 > so the paper's claims are reproducible even though two data splits are not
 > redistributed (see `data/README.md`).
@@ -70,6 +70,7 @@ All from `results/aggregate.json` (gpt-4o-mini, pooled n=3) unless noted.
 | τ_c sweep (no clean separation) | curve | `offline_analyses.json` |
 | Baseline reroute (warm-only 27.7% vs cf@0.75 25.3%) | rates | `offline_analyses.json` |
 | Retrieval-hit fraction (cost) | 47% | phase C across runs |
+| **Camera-ready additions** (per-item bootstrap 95% CIs, pre-registered Wilcoxon tests, chance-agreement baseline 55%, score distribution, routing counts by era, retained lift +0.09 [0.02, 0.17]) | see script output | `scripts/eval_stats.py` over `results/run_{1,2,3}/phase_{A,C,E}.jsonl` |
 
 ## Generalization (robustness, phases A–C only, no promotion)
 
