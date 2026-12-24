@@ -29,6 +29,11 @@ transferred (+0.20 over controls) but leaked onto unrelated items in one domain
 and retained a small part of the lift (+0.09, 95% CI 0.02 to 0.17). Inter-agent
 agreement was 88.3 ± 0.5% (55% by chance) and held on two further base models.
 
+<p align="center">
+  <img src="figures/fig1_architecture.png" alt="Mizaan architecture: retrieval, cold and warm primary scoring, independent auditor, counterfactual router, instance and policy learning channels" width="820">
+</p>
+<p align="center"><em>Figure 1 of the paper. A work item is matched against stored corrections; the primary scores it cold, then warm with retrieved exemplars; the auditor scores from the item and rubric only; the router compares warm and cold gaps against the auditor. Clustered corrections become a human-approved rubric amendment inherited by both agents, and their exemplars are retired.</em></p>
+
 > **Numbering.** The scripts, `REPRODUCIBILITY.md` and the comments below use the
 > preprint's numbering (Section 6, Figures 5–6). In the ICAART camera-ready the
 > same material is Section 5, Tables 1–3 and Figure 3. `scripts/eval_stats.py`
@@ -99,7 +104,7 @@ three runs.
 ├── prompts/                   # exact scoring/auditor prompts (frozen, paper-v1)
 ├── data/                      # authored datasets (with text) + stripped manifests
 ├── results/                   # per-run JSONL + pooled/offline/generalization JSON
-└── figures/                   # TikZ sources (fig 1–4) + rendered data figs (5–6)
+├── figures/                   # TikZ sources (fig 1–4), rendered data figs (5–6), fig1_architecture.png for this README
 ```
 
 See `data/README.md` for the dataset details and `REPRODUCIBILITY.md` for the
